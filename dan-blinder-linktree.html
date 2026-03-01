@@ -184,10 +184,21 @@
       width: 1.6rem;
       text-align: center;
       line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .link-label {
       flex: 1;
+    }
+
+    .link-subtitle {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: #c4a882;
+      margin-top: 0.15rem;
     }
 
     /* ============================================
@@ -275,6 +286,20 @@
          aria-label="Black Country Radio — Dan's radio station">
         <span class="link-icon" aria-hidden="true">📻</span>
         <span class="link-label">Black Country Radio</span>
+      </a>
+
+      <a class="link-btn"
+         href="https://buymeacoffee.com/danielblinder"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Buy Me a Coffee — support Dan Blinder">
+        <span class="link-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+        </span>
+        <span class="link-label">
+          Buy Me a Coffee
+          <span class="link-subtitle">Support the journey</span>
+        </span>
       </a>
 
       <a class="link-btn"
