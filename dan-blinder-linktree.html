@@ -60,7 +60,6 @@
         #0f0a05 70%,
         #0a0603 100%
       );
-      /* Subtle noise texture overlay via CSS */
       position: relative;
     }
 
@@ -128,6 +127,28 @@
     }
 
     /* ============================================
+       Section headings
+       ============================================ */
+    .section-heading {
+      font-family: 'Playfair Display', 'Georgia', serif;
+      font-size: 0.8rem;
+      font-style: italic;
+      color: #c4a882;
+      text-align: center;
+      letter-spacing: 0.12em;
+      opacity: 0.75;
+      padding: 0.1rem 0;
+      user-select: none;
+    }
+
+    .section-divider {
+      width: 50px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(181, 71, 11, 0.35), transparent);
+      margin: 0.25rem auto;
+    }
+
+    /* ============================================
        Link buttons
        ============================================ */
     .links {
@@ -171,7 +192,6 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
     }
 
-    /* Focus ring for keyboard navigation */
     .link-btn:focus-visible {
       outline: 2px solid #c9590f;
       outline-offset: 2px;
@@ -187,6 +207,25 @@
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+
+    /* Wider icon slot for text badges */
+    .link-icon--badge {
+      width: auto;
+      min-width: 1.6rem;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+      text-transform: lowercase;
+      white-space: nowrap;
     }
 
     .link-label {
@@ -254,52 +293,114 @@
     <!-- Links -->
     <nav class="links" aria-label="Dan Blinder's links">
 
+      <!-- ── Section 1: Voice Acting ── -->
+      <div class="section-heading" aria-hidden="true">🎙️ Voice Acting</div>
+
       <a class="link-btn"
-         href="mailto:dan.blinder.voice@gmail.com"
-         aria-label="Work With Me — send an email to book Dan Blinder">
-        <span class="link-icon" aria-hidden="true">🎙️</span>
-        <span class="link-label">Work With Me</span>
+         href="https://www.voices.com/profile/danielblinder"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Dan Blinder on Voices.com">
+        <span class="link-icon link-icon--badge" aria-hidden="true">
+          <span class="badge-pill" style="background:#1c1c1c; color:#fff; border:1px solid rgba(255,255,255,0.18);">voices</span>
+        </span>
+        <span class="link-label">Voices.com</span>
       </a>
 
       <a class="link-btn"
-         href="https://www.danielblinder.com"
+         href="https://voice123.com/voice-actor/danblinder/"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Visit danielblinder.com — Dan's personal website">
-        <span class="link-icon" aria-hidden="true">🌐</span>
-        <span class="link-label">danielblinder.com</span>
+         aria-label="Dan Blinder on Voice123">
+        <span class="link-icon link-icon--badge" aria-hidden="true">
+          <span class="badge-pill" style="background:#ff6600; color:#fff;">voice123</span>
+        </span>
+        <span class="link-label">Voice123</span>
+      </a>
+
+      <a class="link-btn"
+         href="https://www.bodalgo.com/en/voice-over-talents/daniel-blinder"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Dan Blinder on Bodalgo">
+        <span class="link-icon link-icon--badge" aria-hidden="true">
+          <span class="badge-pill" style="background:#1c1c1c; color:#fff; border:1px solid rgba(255,255,255,0.18);">bodalgo</span>
+        </span>
+        <span class="link-label">Bodalgo</span>
       </a>
 
       <a class="link-btn"
          href="https://soundcloud.com/daniel-blinder-voice"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Hear My Voice Work on SoundCloud">
-        <span class="link-icon" aria-hidden="true">🎵</span>
-        <span class="link-label">Hear My Voice Work</span>
+         aria-label="Dan Blinder on SoundCloud — voice demos">
+        <span class="link-icon" aria-hidden="true">
+          <!-- SoundCloud logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="#ff5500" role="img" aria-hidden="true">
+            <path d="M1.175 12.225c-.596 0-1.079.484-1.079 1.08v.444c0 .596.483 1.08 1.08 1.08.595 0 1.079-.484 1.079-1.08v-.444c0-.596-.484-1.08-1.08-1.08zm2.1-1.085c-.737 0-1.334.597-1.334 1.334v1.71c0 .737.597 1.334 1.334 1.334.736 0 1.333-.597 1.333-1.334v-1.71c0-.737-.597-1.334-1.333-1.334zm2.161-.759c-.968 0-1.753.786-1.753 1.754v2.43c0 .968.785 1.754 1.753 1.754.969 0 1.754-.786 1.754-1.754v-2.43c0-.968-.785-1.754-1.754-1.754zm2.187-.634c-1.175 0-2.127.952-2.127 2.127v3.245c0 1.175.952 2.128 2.127 2.128 1.175 0 2.128-.953 2.128-2.128V11.874c0-1.175-.953-2.127-2.128-2.127zm7.87-4.317C14.329 3.888 12.318 2.5 9.997 2.5c-3.867 0-7 3.134-7 7v.02A2.5 2.5 0 000 12.001c0 1.38 1.119 2.5 2.5 2.5h13c1.657 0 3-1.344 3-3 0-1.645-1.262-2.994-2.877-3.113C15.4 6.52 14.274 5.43 13.493 5.43z"/>
+          </svg>
+        </span>
+        <span class="link-label">
+          SoundCloud
+          <span class="link-subtitle">Voice demos</span>
+        </span>
+      </a>
+
+      <a class="link-btn"
+         href="mailto:dan.blinder.voice@gmail.com"
+         aria-label="Book Dan Blinder — send an email">
+        <span class="link-icon" aria-hidden="true">
+          <!-- Envelope -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m2 7 10 7 10-7"/>
+          </svg>
+        </span>
+        <span class="link-label">
+          Book Me
+          <span class="link-subtitle">dan.blinder.voice@gmail.com</span>
+        </span>
+      </a>
+
+      <!-- ── Section 2: Radio & Socials ── -->
+      <div class="section-divider" aria-hidden="true"></div>
+      <div class="section-heading" aria-hidden="true">📻 Radio &amp; Socials</div>
+
+      <a class="link-btn"
+         href="https://www.blackcountryradio.co.uk/player/on-demand/the-atlantic-jukebox-with-dan-blinder/"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="The Atlantic Jukebox with Dan Blinder on Black Country Radio">
+        <span class="link-icon" aria-hidden="true">📻</span>
+        <span class="link-label">
+          The Atlantic Jukebox
+          <span class="link-subtitle">on Black Country Radio</span>
+        </span>
       </a>
 
       <a class="link-btn"
          href="https://www.blackcountryradio.co.uk"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Black Country Radio — Dan's radio station">
-        <span class="link-icon" aria-hidden="true">📻</span>
+         aria-label="Black Country Radio website">
+        <span class="link-icon link-icon--badge" aria-hidden="true">
+          <span class="badge-pill" style="background:#1c1c1c; color:#fff; border:1px solid rgba(255,255,255,0.18);">BCR</span>
+        </span>
         <span class="link-label">Black Country Radio</span>
       </a>
 
       <a class="link-btn"
-         href="https://buymeacoffee.com/danielblinder"
+         href="https://x.com/danblinderradio"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Buy Me a Coffee — support Dan Blinder">
+         aria-label="Dan Blinder on X (Twitter)">
         <span class="link-icon" aria-hidden="true">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+          <!-- X logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.261 5.635 5.902-5.635zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
         </span>
-        <span class="link-label">
-          Buy Me a Coffee
-          <span class="link-subtitle">Support the journey</span>
-        </span>
+        <span class="link-label">@danblinderradio</span>
       </a>
 
       <a class="link-btn"
@@ -307,7 +408,24 @@
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Dan Blinder on Instagram">
-        <span class="link-icon" aria-hidden="true">📸</span>
+        <span class="link-icon" aria-hidden="true">
+          <!-- Instagram logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0"   stop-color="#feda75"/>
+                <stop offset="0.3" stop-color="#fa7e1e"/>
+                <stop offset="0.6" stop-color="#d62976"/>
+                <stop offset="0.9" stop-color="#962fbf"/>
+                <stop offset="1"   stop-color="#4f5bd5"/>
+              </linearGradient>
+            </defs>
+            <rect width="24" height="24" rx="6" fill="url(#ig-grad)"/>
+            <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="0.5"/>
+            <circle cx="12" cy="12" r="4.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/>
+          </svg>
+        </span>
         <span class="link-label">@dan.blinder</span>
       </a>
 
@@ -315,9 +433,15 @@
          href="https://www.youtube.com/channel/UCPcKLzR-XmrZN1WsXmUhOAA"
          target="_blank"
          rel="noopener noreferrer"
-         aria-label="Daniel Blinder on YouTube">
-        <span class="link-icon" aria-hidden="true">🎬</span>
-        <span class="link-label">@DanielBlinder</span>
+         aria-label="Dan Blinder on YouTube">
+        <span class="link-icon" aria-hidden="true">
+          <!-- YouTube logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="16" viewBox="0 0 24 17">
+            <path fill="#ff0000" d="M23.5 2.7A3.01 3.01 0 0021.38.58C19.54.07 12 .07 12 .07S4.46.07 2.62.58A3.01 3.01 0 00.5 2.7C0 4.55 0 8.5 0 8.5s0 3.95.5 5.8a3.01 3.01 0 002.12 2.12C4.46 16.93 12 16.93 12 16.93s7.54 0 9.38-.51a3.01 3.01 0 002.12-2.12C24 12.45 24 8.5 24 8.5s0-3.95-.5-5.8z"/>
+            <path fill="#fff" d="M9.6 12.1V4.9l6.4 3.6-6.4 3.6z"/>
+          </svg>
+        </span>
+        <span class="link-label">YouTube</span>
       </a>
 
       <a class="link-btn"
@@ -325,8 +449,53 @@
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Daniel Blinder on LinkedIn">
-        <span class="link-icon" aria-hidden="true">💼</span>
+        <span class="link-icon" aria-hidden="true">
+          <!-- LinkedIn logo -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+            <rect width="24" height="24" rx="4" fill="#0077b5"/>
+            <path fill="#fff" d="M7.2 9.6H4.8v9.6h2.4V9.6zm-1.2-3.8a1.4 1.4 0 110 2.8 1.4 1.4 0 010-2.8zm4.4 3.8H8v9.6h2.4v-4.8c0-2.2 3.2-2.4 3.2 0v4.8H16v-5.8c0-4.5-5.2-4.4-5.6-.6V9.6z"/>
+          </svg>
+        </span>
         <span class="link-label">LinkedIn</span>
+      </a>
+
+      <a class="link-btn"
+         href="mailto:Dan.blinder@blackcountryradio.co.uk"
+         aria-label="Email Dan Blinder at Black Country Radio">
+        <span class="link-icon" aria-hidden="true">
+          <!-- Envelope -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m2 7 10 7 10-7"/>
+          </svg>
+        </span>
+        <span class="link-label">
+          BCR Email
+          <span class="link-subtitle">Dan.blinder@blackcountryradio.co.uk</span>
+        </span>
+      </a>
+
+      <!-- ── Buy Me a Coffee ── -->
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <a class="link-btn"
+         href="https://buymeacoffee.com/danielblinder"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="Buy Me a Coffee — support Dan Blinder">
+        <span class="link-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+        </span>
+        <span class="link-label">
+          Buy Me a Coffee
+          <span class="link-subtitle">Support the journey</span>
+        </span>
       </a>
 
     </nav>
